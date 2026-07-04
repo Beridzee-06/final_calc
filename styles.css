@@ -1,0 +1,195 @@
+html {
+  font-size: 10px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #3a4663;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "League Spartan";
+  min-height: 100vh;
+}
+
+.calculator {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+header {
+  width: 32.7rem;
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 0.8rem;
+}
+
+header h1 {
+  color: #fff;
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+
+.chooseTheme {
+  display: flex;
+  gap: 2.6rem;
+}
+
+.chooseTheme p {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+}
+
+.themeBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.themeNumber {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 0.7rem;
+}
+
+.themeNumber span {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.changeTheme {
+  width: 7.1rem;
+  height: 2.6rem;
+  border-radius: 1.3rem;
+  background: #242d44;
+  display: flex;
+  align-items: center;
+  padding: 0.5rem;
+}
+
+.ball {
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: #d03f2f;
+}
+
+main {
+  width: 32.7rem;
+  height: 8.8rem;
+  background: #181f33;
+  border-radius: 1rem;
+  color: #fff;
+  text-align: right;
+  font-size: 4rem;
+  font-weight: 700;
+  padding: 2.9rem 2.4rem;
+  overflow: hidden;
+}
+
+section {
+  width: 32.7rem;
+  background: #242d44;
+  border-radius: 1rem;
+  padding: 2.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+
+.buttonSmall {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.3rem;
+}
+
+.buttonSmall button {
+  width: 6rem;
+  height: 6.4rem;
+  border: none;
+  border-radius: 1rem;
+  background: #eae3dc;
+  box-shadow: 0 -4px 0 0 #b3a497 inset;
+  color: #434a59;
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+
+.buttonDel {
+  background: #647198;
+  color: #fff;
+  font-size: 2rem;
+  box-shadow: 0 -4px 0 0 #414e73 inset;
+}
+
+.buttonLarge {
+  display: flex;
+  gap: 1.3rem;
+}
+
+.buttonLarge button {
+  width: 13.35rem;
+  height: 6.4rem;
+  border: none;
+  border-radius: 1rem;
+  background: #647198;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  box-shadow: 0 -4px 0 0 #414e73 inset;
+}
+
+.buttonEqual {
+  background: #d03f2f;
+  box-shadow: 0 -4px 0 0 #93261a inset;
+}
+
+@media (min-width: 376px) {
+  header {
+    width: 53.3rem;
+  }
+
+  main {
+    width: 54rem;
+    height: 12.8rem;
+    font-size: 5.6rem;
+    padding: 4rem 3.2rem;
+  }
+
+  section {
+    width: 54rem;
+    padding: 3.2rem;
+    gap: 2.4rem;
+  }
+
+  .buttonSmall {
+    gap: 2.4rem;
+  }
+
+  .buttonSmall button {
+    width: 10.1rem;
+    font-size: 4rem;
+  }
+
+  .buttonDel {
+    font-size: 2.8rem;
+  }
+
+  .buttonLarge {
+    gap: 2.4rem;
+  }
+
+  .buttonLarge button {
+    width: 22.7rem;
+    font-size: 2.8rem;
+  }
+}
